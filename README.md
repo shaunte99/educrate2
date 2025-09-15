@@ -1,1 +1,1 @@
-# educrate2
+# EduCrateTemplate
